@@ -1,0 +1,10 @@
+{
+  "_note": "Edit then restart. Payment methods with enabled=false are hidden. Put the real account details in 'instructions'. Nothing here is a real account yet.",
+  "payment_methods": [
+    {"id": "instapay", "enabled": false, "name": {"ar": "إنستاباي", "en": "InstaPay"}, "instructions": {"ar": "", "en": ""}},
+    {"id": "wallet", "enabled": false, "name": {"ar": "محفظة موبايل", "en": "Mobile wallet"}, "instructions": {"ar": "", "en": ""}},
+    {"id": "card_link", "enabled": false, "name": {"ar": "رابط دفع بالكارت", "en": "Card payment link"}, "instructions": {"ar": "", "en": ""}}
+  ],
+  "refund_policy": {"ar": "", "en": ""},
+  "support_hint": {"ar": "اكتب رسالتك وسيرد عليك المالك.", "en": "Write your message and the owner will reply."}
+}

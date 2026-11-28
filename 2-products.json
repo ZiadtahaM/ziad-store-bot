@@ -1,0 +1,348 @@
+{
+ "_note": "Price is null until Ziad sets it. The bot never shows a made-up price: a product with price null shows 'price not set' and routes to support. delivery.url is the file/link sent after you approve a payment. Fill both, then restart.",
+ "currency": null,
+ "categories": [
+  {
+   "id": "free",
+   "name": {
+    "ar": "🎁 عينة مجانية",
+    "en": "🎁 Free sample"
+   }
+  },
+  {
+   "id": "freelance",
+   "name": {
+    "ar": "أدوات المستقل",
+    "en": "Freelancer tools"
+   }
+  },
+  {
+   "id": "business",
+   "name": {
+    "ar": "أدوات المحلات والعيادات",
+    "en": "Shop and clinic tools"
+   }
+  },
+  {
+   "id": "career",
+   "name": {
+    "ar": "التوظيف والسيرة الذاتية",
+    "en": "Career"
+   }
+  },
+  {
+   "id": "services",
+   "name": {
+    "ar": "خدمات وجلسات",
+    "en": "Services and sessions"
+   }
+  }
+ ],
+ "products": [
+  {
+   "id": "free_sample",
+   "category": "free",
+   "type": "free",
+   "name": {
+    "ar": "عينة مجانية من الحزم",
+    "en": "Free sample from the kits"
+   },
+   "desc": {
+    "ar": "جرّب عينة مجانية قبل ما تشتري. المالك يحدد الملف.",
+    "en": "Try a free sample before you buy. The owner sets the file."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit01",
+   "category": "freelance",
+   "type": "digital",
+   "name": {
+    "ar": "متتبع عملاء ومشاريع المستقل",
+    "en": "Freelance Client CRM and Project Tracker"
+   },
+   "desc": {
+    "ar": "ملف إكسل بمعادلات ولوحة متابعة للعملاء والمشاريع. قابل للتعديل، تحميل فوري، بدون اشتراك.",
+    "en": "Excel file with formulas and a dashboard for clients and projects. Editable, instant download, no subscription."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit02",
+   "category": "freelance",
+   "type": "digital",
+   "name": {
+    "ar": "قالب فواتير المستقل",
+    "en": "Freelancer Invoice Kit"
+   },
+   "desc": {
+    "ar": "قالب فواتير قابل للتعديل.",
+    "en": "Editable invoice template."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit03",
+   "category": "freelance",
+   "type": "digital",
+   "name": {
+    "ar": "قالب عروض الأسعار",
+    "en": "Proposal Kit"
+   },
+   "desc": {
+    "ar": "قالب عرض سعر للعملاء قابل للتعديل.",
+    "en": "Editable client proposal template."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit04",
+   "category": "freelance",
+   "type": "digital",
+   "name": {
+    "ar": "حزمة استقبال العميل",
+    "en": "Client Onboarding Kit"
+   },
+   "desc": {
+    "ar": "خطوات ونماذج لاستقبال عميل جديد.",
+    "en": "Steps and forms for onboarding a new client."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit05",
+   "category": "freelance",
+   "type": "digital",
+   "name": {
+    "ar": "نطاق العمل والعقد",
+    "en": "Scope and Contract Kit"
+   },
+   "desc": {
+    "ar": "نماذج نطاق العمل وعقد بسيط.",
+    "en": "Scope of work and simple contract templates."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit06",
+   "category": "freelance",
+   "type": "digital",
+   "name": {
+    "ar": "لوحة المستقل المالية",
+    "en": "Freelancer Finance Dashboard"
+   },
+   "desc": {
+    "ar": "لوحة إكسل للدخل والمصروفات.",
+    "en": "Excel dashboard for income and expenses."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit07",
+   "category": "freelance",
+   "type": "digital",
+   "name": {
+    "ar": "مخطط الميزانية الشهرية",
+    "en": "Monthly Budget Planner"
+   },
+   "desc": {
+    "ar": "مخطط ميزانية شهرية بقاعدة 50/30/20.",
+    "en": "Monthly budget planner using the 50/30/20 rule."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit09",
+   "category": "freelance",
+   "type": "digital",
+   "name": {
+    "ar": "متتبع العادات والأهداف",
+    "en": "Habit and Goal Tracker"
+   },
+   "desc": {
+    "ar": "متتبع عادات وأهداف قابل للتعديل.",
+    "en": "Editable habit and goal tracker."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit10",
+   "category": "freelance",
+   "type": "digital",
+   "name": {
+    "ar": "تقويم محتوى للمشاريع الصغيرة",
+    "en": "Small Business Content Calendar"
+   },
+   "desc": {
+    "ar": "تقويم محتوى 2027 للمشاريع الصغيرة.",
+    "en": "2027 content calendar for small businesses."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit16",
+   "category": "business",
+   "type": "digital",
+   "name": {
+    "ar": "متتبع طلبات إنستجرام والدفع عند الاستلام",
+    "en": "Instagram Order and COD Tracker"
+   },
+   "desc": {
+    "ar": "إكسل لمتابعة طلبات إنستجرام وحالة كل طلب.",
+    "en": "Excel tracker for Instagram orders and the status of each one."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit17",
+   "category": "business",
+   "type": "digital",
+   "name": {
+    "ar": "متتبع المخزون للمحلات الصغيرة",
+    "en": "Inventory Tracker for Small Shops"
+   },
+   "desc": {
+    "ar": "إكسل مع تنبيه نقص المخزون.",
+    "en": "Excel with reorder alerts and margins."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit18",
+   "category": "business",
+   "type": "digital",
+   "name": {
+    "ar": "متتبع مواعيد ومرضى العيادة",
+    "en": "Clinic Appointments and Patients Tracker"
+   },
+   "desc": {
+    "ar": "إكسل لجدول يومي للمواعيد.",
+    "en": "Excel daily appointment schedule."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit19",
+   "category": "career",
+   "type": "digital",
+   "name": {
+    "ar": "حزمة السيرة الذاتية وخطاب التقديم للمطورين",
+    "en": "Developer Resume and Cover Letter Kit"
+   },
+   "desc": {
+    "ar": "قوالب سيرة ذاتية وخطاب تقديم للمطورين.",
+    "en": "Resume and cover letter templates for developers."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "kit20",
+   "category": "freelance",
+   "type": "digital",
+   "name": {
+    "ar": "حزمة رسائل واتساب للمستقل",
+    "en": "Freelancer WhatsApp Message Kit"
+   },
+   "desc": {
+    "ar": "نماذج رسائل واتساب للتعامل مع العملاء.",
+    "en": "WhatsApp message templates for dealing with clients."
+   },
+   "price": null,
+   "delivery": {
+    "url": "",
+    "file_id": ""
+   }
+  },
+  {
+   "id": "audit",
+   "category": "services",
+   "type": "service",
+   "name": {
+    "ar": "مراجعة مدفوعة",
+    "en": "Paid audit"
+   },
+   "desc": {
+    "ar": "مراجعة مدفوعة. التفاصيل يحددها المالك.",
+    "en": "Paid audit. Scope is set by the owner."
+   },
+   "price": null,
+   "delivery": {
+    "url": ""
+   }
+  },
+  {
+   "id": "topmate",
+   "category": "services",
+   "type": "service",
+   "name": {
+    "ar": "جلسة على Topmate",
+    "en": "Topmate session"
+   },
+   "desc": {
+    "ar": "جلسة فردية تُحجز على Topmate.",
+    "en": "One-to-one session booked on Topmate."
+   },
+   "price": null,
+   "delivery": {
+    "url": ""
+   },
+   "booking_url": ""
+  }
+ ]
+}

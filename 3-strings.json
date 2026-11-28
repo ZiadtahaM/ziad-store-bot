@@ -1,0 +1,178 @@
+{
+ "pick_lang": {
+  "ar": "اختار اللغة / Choose your language",
+  "en": "اختار اللغة / Choose your language"
+ },
+ "welcome": {
+  "ar": "أهلا بيك في المتجر. اختار من القائمة:",
+  "en": "Welcome to the store. Choose from the menu:"
+ },
+ "btn_products": {
+  "ar": "🛍 المنتجات",
+  "en": "🛍 Products"
+ },
+ "btn_orders": {
+  "ar": "📦 طلباتي",
+  "en": "📦 My orders"
+ },
+ "btn_support": {
+  "ar": "💬 الدعم",
+  "en": "💬 Support"
+ },
+ "btn_refund": {
+  "ar": "↩️ الاسترجاع",
+  "en": "↩️ Refund"
+ },
+ "btn_lang": {
+  "ar": "🌐 English",
+  "en": "🌐 العربية"
+ },
+ "btn_back": {
+  "ar": "⬅️ رجوع",
+  "en": "⬅️ Back"
+ },
+ "btn_home": {
+  "ar": "🏠 القائمة",
+  "en": "🏠 Menu"
+ },
+ "btn_buy": {
+  "ar": "🛒 اطلب",
+  "en": "🛒 Order"
+ },
+ "btn_paid": {
+  "ar": "✅ دفعت",
+  "en": "✅ I paid"
+ },
+ "btn_cancel": {
+  "ar": "إلغاء",
+  "en": "Cancel"
+ },
+ "btn_ask": {
+  "ar": "💬 اسأل عن السعر",
+  "en": "💬 Ask about price"
+ },
+ "btn_book": {
+  "ar": "📅 احجز",
+  "en": "📅 Book"
+ },
+ "choose_cat": {
+  "ar": "اختار القسم:",
+  "en": "Choose a category:"
+ },
+ "choose_product": {
+  "ar": "اختار المنتج:",
+  "en": "Choose a product:"
+ },
+ "price_line": {
+  "ar": "السعر: {price} {cur}",
+  "en": "Price: {price} {cur}"
+ },
+ "price_unset": {
+  "ar": "السعر: لم يحدد بعد. اسأل الدعم.",
+  "en": "Price: not set yet. Ask support."
+ },
+ "choose_payment": {
+  "ar": "طلب رقم {oid}: {name}\nالمبلغ: {price} {cur}\nاختار طريقة الدفع:",
+  "en": "Order {oid}: {name}\nAmount: {price} {cur}\nChoose a payment method:"
+ },
+ "no_payment": {
+  "ar": "طرق الدفع لسه متضافتش. اكتب للدعم وهنرد عليك.",
+  "en": "Payment methods are not set up yet. Message support and we will reply."
+ },
+ "pay_howto": {
+  "ar": "طلب رقم {oid}\n{method}\n{instructions}\n\nبعد الدفع اضغط (دفعت) وابعت صورة التحويل أو رقم العملية.",
+  "en": "Order {oid}\n{method}\n{instructions}\n\nAfter paying tap (I paid) and send the transfer screenshot or reference number."
+ },
+ "send_proof": {
+  "ar": "ابعت صورة التحويل أو رقم العملية دلوقتي.",
+  "en": "Send the transfer screenshot or reference number now."
+ },
+ "proof_received": {
+  "ar": "استلمنا إثبات الدفع لطلب {oid}. هنراجعه ونبعتلك المنتج هنا.",
+  "en": "Payment proof received for order {oid}. We will check it and send the product here."
+ },
+ "delivered": {
+  "ar": "تم تأكيد الدفع لطلب {oid}. ده منتجك:",
+  "en": "Payment confirmed for order {oid}. Here is your product:"
+ },
+ "delivery_pending": {
+  "ar": "تم تأكيد الدفع لطلب {oid}. هيوصلك الملف من المالك هنا قريب.",
+  "en": "Payment confirmed for order {oid}. The owner will send the file here shortly."
+ },
+ "rejected": {
+  "ar": "لم نتمكن من تأكيد الدفع لطلب {oid}. تواصل مع الدعم.",
+  "en": "We could not confirm payment for order {oid}. Contact support."
+ },
+ "support_prompt": {
+  "ar": "اكتب رسالتك وسيرد عليك المالك هنا.",
+  "en": "Write your message and the owner will reply here."
+ },
+ "support_sent": {
+  "ar": "وصلت رسالتك. هنرد هنا.",
+  "en": "Message sent. We will reply here."
+ },
+ "refund_text": {
+  "ar": "سياسة الاسترجاع:\n{policy}",
+  "en": "Refund policy:\n{policy}"
+ },
+ "refund_unset": {
+  "ar": "سياسة الاسترجاع لسه متحددتش. اطلب مراجعة من الدعم.",
+  "en": "The refund policy is not set yet. Ask support to review your case."
+ },
+ "btn_refund_req": {
+  "ar": "اطلب استرجاع لطلب",
+  "en": "Request refund for order"
+ },
+ "refund_sent": {
+  "ar": "وصل طلب الاسترجاع لطلب {oid}. هنراجعه ونرد عليك.",
+  "en": "Refund request received for order {oid}. We will review it and reply."
+ },
+ "no_orders": {
+  "ar": "مفيش طلبات لسه.",
+  "en": "No orders yet."
+ },
+ "order_line": {
+  "ar": "طلب {oid}: {name} ({status})",
+  "en": "Order {oid}: {name} ({status})"
+ },
+ "st_new": {
+  "ar": "جديد",
+  "en": "new"
+ },
+ "st_proof": {
+  "ar": "في المراجعة",
+  "en": "under review"
+ },
+ "st_paid": {
+  "ar": "مدفوع",
+  "en": "paid"
+ },
+ "st_rejected": {
+  "ar": "مرفوض",
+  "en": "rejected"
+ },
+ "st_refund": {
+  "ar": "طلب استرجاع",
+  "en": "refund requested"
+ },
+ "cancelled": {
+  "ar": "تم الإلغاء.",
+  "en": "Cancelled."
+ },
+ "disclaimer": {
+  "ar": "قوالب وأدوات فقط. لا نضمن دخل أو نتائج معينة.",
+  "en": "Templates and tools only. No income or results are guaranteed."
+ },
+ "btn_free": {
+  "ar": "🎁 احصل عليه مجانا",
+  "en": "🎁 Get it free"
+ },
+ "free_sent": {
+  "ar": "ده ملفك المجاني:",
+  "en": "Here is your free file:"
+ },
+ "free_pending": {
+  "ar": "العينة المجانية لسه مش جاهزة. اكتب للدعم وهنبعتها لك.",
+  "en": "The free sample is not loaded yet. Message support and we will send it."
+ }
+}
