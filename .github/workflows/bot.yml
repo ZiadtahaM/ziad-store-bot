@@ -6,6 +6,9 @@ on:
 concurrency:
   group: store-bot
   cancel-in-progress: false
+permissions:
+  actions: write
+  contents: read
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -24,3 +27,8 @@ jobs:
           STORE_DB: /tmp/store.db
           PORT: "8080"
           RUN_SECONDS: "330"
+      - name: start next window
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run bot.yml --ref main -R ${{ github.repository }}
