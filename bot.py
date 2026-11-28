@@ -341,7 +341,17 @@ async def main():
             except Exception as e:
                 logging.warning("keepalive failed: %s", e)
     asyncio.create_task(keepalive())
-    await dp.start_polling(bot)
+    run_s = int(os.environ.get("RUN_SECONDS", "0"))
+    try:
+        if run_s:
+            # scheduled-runner mode: poll for a fixed window, then exit cleanly; Telegram keeps unconfirmed updates for the next run
+            await asyncio.wait_for(dp.start_polling(bot, handle_signals=False), run_s)
+        else:
+            await dp.start_polling(bot)
+    except asyncio.TimeoutError:
+        logging.info("run window over, exiting")
+    finally:
+        await bot.session.close()
 
 
 if __name__ == "__main__":
