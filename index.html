@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ziad-store-bot</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:48px 24px}
+h1{font-size:2rem;margin:0 0 8px}
+.desc{color:#9da7b3;font-size:1.1rem;margin:0 0 8px}
+.forknote{background:#1c2129;border:1px solid #30363d;border-radius:8px;padding:10px 14px;color:#9da7b3;font-size:.9rem;margin:16px 0}
+.forknote a{color:#6ea8fe}
+article{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px 28px;margin-top:20px}
+article h1,article h2,article h3{margin-top:1.2em}
+article a{color:#6ea8fe}
+article img{max-width:100%}
+article pre{background:#0d1117;padding:12px;border-radius:8px;overflow-x:auto}
+article code{background:#1c2129;padding:2px 6px;border-radius:4px;font-size:.9em}
+article pre code{background:none;padding:0}
+footer{margin-top:28px;font-size:.95rem}
+footer a{color:#6ea8fe;text-decoration:none;border:1px solid #30363d;border-radius:8px;padding:10px 16px;display:inline-block}
+</style></head><body><main>
+<h1>ziad-store-bot</h1>
+<p class="desc">Project repository</p>
+
+<article><h1>Telegram store bot (own products only)</h1>
+<p>Arabic and English buttons. Products: freelancer and shop/clinic Excel kits, resume kit, paid audit, Topmate sessions. Nothing here sells accounts or anyone else's catalog.</p>
+<h2>Flow</h2>
+<p>start -&gt; language -&gt; menu (Products, My orders, Support, Refund, Language)<br>
+Products -&gt; category -&gt; product page -&gt; Order -&gt; payment method -&gt; pay instructions -&gt; "I paid" + proof<br>
+Proof goes to the admin with Approve / Reject. Approve sends the file or link to the buyer. Admin replies to a forwarded support message and the bot relays it to the user. Refund: policy text plus "request refund" on a paid order, sent to the admin.</p>
+<h2>Before it can sell (owner decisions, nothing is invented)</h2>
+<ol>
+<li>products.json: set <code class="notranslate">price</code> and <code class="notranslate">currency</code>, and <code class="notranslate">delivery.url</code> or <code class="notranslate">delivery.file_id</code> per product. Price null = the bot shows "price not set" and sends the buyer to support.</li>
+<li>config.json: turn on payment methods and write the real instructions; write the refund policy (ar and en). Empty policy = bot says it is not set.</li>
+<li>Topmate / audit: set <code class="notranslate">booking_url</code> or leave to support.</li>
+</ol>
+<h2>Run</h2>
+<pre class="notranslate"><code class="notranslate">python -m venv .venv &amp;&amp; . .venv/bin/activate &amp;&amp; pip install -r requirements.txt
+export BOT_TOKEN=...      # from @BotFather, set on the server only
+export ADMIN_IDS=123456   # your Telegram numeric id (ask @userinfobot)
+python bot.py
+</code></pre>
+<p>Test without a token: <code class="notranslate">python test_flow.py</code> (fake Telegram API, 127 calls, checks every page in both languages, payment, approval, delivery, refund).</p>
+<h2>Deploy</h2>
+<ul>
+<li>Docker: <code class="notranslate">docker build -t store-bot . &amp;&amp; docker run -d --restart=always --env-file .env -v storebot:/data store-bot</code> (polling, no open port needed). Works on any small VPS, Railway or Fly.io worker.</li>
+<li>systemd alternative: ExecStart=/path/.venv/bin/python /path/bot.py with EnvironmentFile=/path/.env, Restart=always.</li>
+<li>Keep BOT_TOKEN only in the host's env or secret store. Rotate it at <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Botfather/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Botfather">@Botfather</a> if it ever appears in a chat.</li>
+<li>Back up store.db (orders).</li>
+</ul>
+<h2>Notes</h2>
+<ul>
+<li>File delivery: send the file to the bot once from the admin account, read the file_id from the update, put it in <code class="notranslate">delivery.file_id</code>. Links work with <code class="notranslate">delivery.url</code>.</li>
+<li>Payments are manual (proof then approve). No payment API is wired, so no money moves through code.</li>
+</ul></article>
+<footer><a href="https://github.com/ZiadtahaM/ziad-store-bot">View on GitHub</a></footer>
+</main></body></html>
